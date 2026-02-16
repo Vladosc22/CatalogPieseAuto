@@ -537,7 +537,7 @@ function Header({ cartCount, onCartClick }) {
           </div>
         </div>
         <nav className="navbar">
-          <a href="#" className="logo" onClick={e => e.preventDefault()}>
+          <a href="/" className="logo" onClick={e => e.preventDefault()}>
             <div className="logo-hex">⚙</div>
             <div>
               <div className="logo-name">AutoPiesă</div>
@@ -547,7 +547,7 @@ function Header({ cartCount, onCartClick }) {
           <ul className="nav-menu">
             {NAV_LINKS.map(l => (
                 <li key={l}>
-                  <a href="#" className={active === l ? "active" : ""} onClick={e => { e.preventDefault(); setActive(l); }}>
+                  <a href="/" className={active === l ? "active" : ""} onClick={e => { e.preventDefault(); setActive(l); }}>
                     {l}
                   </a>
                 </li>
@@ -761,7 +761,7 @@ function Footer() {
             <p className="f-desc">Partenerul tău de încredere pentru piese auto originale și aftermarket. Stoc permanent, livrare rapidă, garanție certificată pe toate produsele.</p>
             <div className="f-socials">
               {[["📘","Facebook"],["💼","LinkedIn"],["🐦","Twitter"],["▶️","YouTube"],["📸","Instagram"]].map(([ico,lbl])=>(
-                  <a key={lbl} href="#" className="soc-btn" title={lbl}>{ico}</a>
+                  <a key={lbl} href="/" className="soc-btn" title={lbl}>{ico}</a>
               ))}
             </div>
           </div>
@@ -769,7 +769,7 @@ function Footer() {
             <div className="f-col-title">Navigare</div>
             <ul className="f-links">
               {["Acasă","Catalog Produse","Branduri Partenere","Oferte Speciale","Blog Auto","Despre Noi"].map(l=>(
-                  <li key={l}><a href="#">{l}</a></li>
+                  <li key={l}><a href="/">{l}</a></li>
               ))}
             </ul>
           </div>
@@ -777,7 +777,7 @@ function Footer() {
             <div className="f-col-title">Clienți</div>
             <ul className="f-links">
               {["Contul Meu","Urmărire Comandă","Politica de Retur","Garanții","Metode de Plată","Întrebări Frecvente"].map(l=>(
-                  <li key={l}><a href="#">{l}</a></li>
+                  <li key={l}><a href="/">{l}</a></li>
               ))}
             </ul>
           </div>
@@ -800,7 +800,7 @@ function Footer() {
           <p className="f-copy">© 2025 <strong>AutoPiesă SRL</strong>. Toate drepturile rezervate. CUI: RO12345678</p>
           <ul className="f-legal">
             {["Termeni & Condiții","Confidențialitate","Cookie-uri","ANPC"].map(l=>(
-                <li key={l}><a href="#">{l}</a></li>
+                <li key={l}><a href="/">{l}</a></li>
             ))}
           </ul>
         </div>
